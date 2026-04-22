@@ -1,0 +1,30 @@
+:root {
+  --bg: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  --text: #333;
+  --card-bg: rgba(255, 255, 255, 0.1);
+}
+
+.dark {
+  --bg: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+  --text: #ddd;
+  --card-bg: rgba(0, 0, 0, 0.3);
+}
+
+.app {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  transition: background 0.3s;
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
